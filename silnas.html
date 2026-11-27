@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head>
+<title>SILNAS — Case study · Revi Fauziah</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head><body class="theme-sil">
+<nav class="nav"><div class="wrap">
+  <a href="index.html" class="logo">Revi Fauziah<span>.</span></a>
+  <ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  <a href="mailto:revifauziah12@gmail.com" class="btn sm">Email me</a>
+</div></nav>
+
+<header class="cs-hero"><div class="wrap">
+  <a href="index.html#work" class="back">← All projects</a>
+  <div class="tags"><span class="tag real">● Real project</span><span class="tag"><span class="dot"></span>Web · Enterprise dashboard</span><span class="tag"><span class="dot"></span>Healthcare / Public sector</span></div>
+  <h1>SILNAS</h1>
+  <p class="tagline">Sistem Informasi Laboratorium Nasional: designing clear, role-based workflows for a national laboratory information system.</p>
+  <div class="cs-meta">
+    <div><span>Role</span>Business Analyst &amp; UI/UX Designer</div>
+    <div><span>Platform</span>Web (desktop)</div>
+    <div><span>Scope</span>Human Clinical, Environmental, Vector &amp; BPP</div>
+    <div><span>Timeline</span>Jan 2026 – Present<br><small style="color:var(--ink-3)">Freelance · PT Berkat Harmoni Teknologi</small></div>
+  </div>
+  <div class="cs-cover"><div class="browser-bar"><i></i><i></i><i></i><b>silnas · Spesimen Klinis · Registrasi</b></div><img src="assets/silnas/halaman-registrasi.webp" alt="SILNAS specimen registration list"></div>
+</div></header>
+
+<div class="wrap cs-body">
+  <ul class="toc">
+    <li class="on"><a href="#overview">Project Overview</a></li><li><a href="#problem">Problem &amp; Background</a></li><li><a href="#role">My Role</a></li><li><a href="#process">Design Process</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#solutions">Design Solutions</a></li><li><a href="#final">Final Design</a></li><li><a href="#outcome">Outcome &amp; Learnings</a></li>
+  </ul>
+  <main>
+    <section class="blk" id="overview"><div class="n">01</div><h2>Project Overview</h2>
+      <p>SILNAS is a laboratory information system built to <strong>digitize and integrate laboratory operations</strong>. It covers the whole journey of a sample: registration, specimen handling, lab testing, result verification and validation, issuing the result report (Laporan Hasil), and data management and surveillance.</p>
+    </section>
+
+    <section class="blk" id="problem"><div class="n">02</div><h2>Problem &amp; Background</h2>
+      <p>The project is highly complex. One system has to serve <strong>several laboratory types, many user roles, multi-step testing workflows</strong>, and integrations with external health systems.</p>
+      <div class="callout">The core design question: how do you keep a data-heavy, multi-role, multi-step system clear enough that operators make fewer mistakes?</div>
+    </section>
+
+    <section class="blk" id="role"><div class="n">03</div><h2>My Role</h2>
+      <p>I had a dual role. As a <strong>Business Analyst</strong>, I wrote the PRD documentation. As a <strong>UI/UX Designer</strong>, I designed the system UI/UX for laboratory workflows, translating business and operational requirements into design solutions that different user roles can actually use.</p>
+      <div class="grid3" style="margin-top:28px">
+        <div class="card"><h4><span class="ix">A</span>Human Clinical</h4><ul><li>Human specimen registration</li><li>Clinical examinations</li><li>Result verification &amp; validation</li><li>Reflex tests</li><li>Issuing result reports (LH)</li></ul></div>
+        <div class="card"><h4><span class="ix">B</span>Environmental</h4><ul><li>Environmental sample registration</li><li>Sample types &amp; sub-types</li><li>Test parameters</li><li>Quality standards (baku mutu)</li><li>Environmental test results</li></ul></div>
+        <div class="card"><h4><span class="ix">C</span>Vector &amp; BPP</h4><ul><li>Vector &amp; disease-carrying animal samples</li><li>Vector types &amp; life stages</li><li>Testing methods</li><li>Identification &amp; observation results</li><li>Insecticide resistance testing</li></ul></div>
+        <div class="card"><h4><span class="ix">D</span>Workflow &amp; Operations</h4><ul><li>Sample registration &amp; distribution</li><li>Process status management</li><li>Verification &amp; validation flow</li><li>Digital signature (e-sign)</li><li>Billing &amp; payments</li><li>Roles &amp; access rights</li><li>Operational monitoring dashboard</li></ul></div>
+        <div class="card dark" style="grid-column:span 2"><h4 style="color:#fff"><span class="ix" style="background:#1d3b39;color:#7fe0d8">E</span>Integrations &amp; supporting systems</h4><p style="margin-bottom:14px">The design had to account for SILNAS connecting to the wider health-system ecosystem and external services:</p>
+          <div class="integr"><span>SATUSEHAT</span><span>E-Sign</span><span>SKDR / eWARS</span><span>Payment Gateway</span><span>HAPI FHIR</span></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="process"><div class="n">04</div><h2>Design Process</h2>
+      <p>I took SILNAS from requirements all the way to a tested build, with the product owner involved at every step.</p>
+      <ol class="steps">
+        <li><b>Requirements &amp; PRD (2 months)</b><p>I gathered requirements with the product owner and health experts over two months and wrote them up as the PRD.</p></li>
+        <li><b>From PRD to UI/UX</b><p>I translated the PRD into user flows and interface designs for each lab workflow and user role.</p></li>
+        <li><b>Flow-by-flow approval</b><p>Every UI flow was discussed with the product owner. I only moved on to the next flow once the current one was approved.</p></li>
+        <li><b>Developer handoff</b><p>The approved designs were handed off to the developers.</p></li>
+        <li><b>Testing against requirements</b><p>Once the system was built, my colleagues and I tested whether it matched the requirements we had defined.</p></li>
+      </ol>
+      <p style="margin-top:36px">The clinical specimen flow alone runs through ten stages, and each one is visible in the registration list:</p>
+      <div class="flow">
+        <div><small>01</small>Registration</div><div><small>02</small>Specimen collection</div><div><small>03</small>Payment</div><div><small>04</small>Distribution</div><div><small>05</small>Sample receipt (lab)</div>
+        <div><small>06</small>Results</div><div><small>07</small>Verification</div><div><small>08</small>Validation</div><div><small>09</small>E-Sign</div><div><small>10</small>Report pickup (LH)</div>
+      </div>
+      <div class="caption">The 10-stage status tracker from the "Spesimen Klinis – Registrasi" screen.</div>
+    </section>
+
+    <section class="blk" id="challenges"><div class="n">05</div><h2>Challenges</h2>
+      <div class="grid2">
+        <div class="card"><h4><span class="ix">1</span>Complex workflows</h4><p>Operational flows with many stages and many user roles.</p></div>
+        <div class="card"><h4><span class="ix">2</span>Multiple laboratory types</h4><p>Human Clinical, Environmental and Vector &amp; BPP needs, all in one system.</p></div>
+        <div class="card"><h4><span class="ix">3</span>Data-heavy interface</h4><p>Test data, parameters, reference values and statuses had to be shown in a structured way.</p></div>
+        <div class="card"><h4><span class="ix">4</span>Role-based experience</h4><p>Every user should see only the information and actions that match their responsibilities.</p></div>
+        <div class="card" style="grid-column:span 2"><h4><span class="ix">5</span>Operational clarity</h4><p>Statuses, notifications and system feedback had to be easy to understand, to reduce operational errors.</p></div>
+      </div>
+    </section>
+
+    <section class="blk" id="solutions"><div class="n">06</div><h2>Design Solutions</h2>
+      <div class="sol"><div><div class="for">For: complex workflows · clarity</div><h4>Progress at a glance, right in the list</h4><p>Each registration row carries a compact 10-step status tracker, a detail status and a color-coded priority badge (Umum, Secepatnya, Terwaktu, Emergency), so staff can scan where every specimen is without opening it.</p></div>
+        <div class="shot crop"><img src="assets/silnas/halaman-registrasi.webp" alt=""></div></div>
+      <div class="sol"><div><div class="for">For: role-based experience</div><h4>Actions that match the record's state</h4><p>The row menu changes with the status: Edit / QR Code / Print / Delete for sent records, and Revise for records waiting on revision.</p></div>
+        <div class="shot"><img src="assets/silnas/crop-actions.webp" alt="Row actions menu and status tracker"></div></div>
+      <div class="sol"><div><div class="for">For: complex workflows</div><h4>Long forms broken into a stepper</h4><p>Registration is split into stages (Basic Information → Examination Request → Done), with grouped fields and a clear success screen once the data is saved.</p></div>
+        <div class="shot crop"><img src="assets/silnas/informasi-dasar.webp" alt=""></div></div>
+      <div class="sol"><div><div class="for">For: data-heavy interface</div><h4>Structured result entry &amp; verification</h4><p>Results are grouped per sample, with quality standard, reference value, tester and method in one table. Verifiers tick "Lolos Verifikasi" per parameter or for everything at once, and samples received with notes are flagged.</p></div>
+        <div class="shot"><img src="assets/silnas/crop-verif.webp" alt="Verification table"></div></div>
+      <div class="sol"><div><div class="for">For: operational clarity · traceability</div><h4>Revision history &amp; e-signed reports</h4><p>A revision history modal shows who changed what and when. The final Laporan Hasil is previewed and signed digitally inside the flow.</p></div>
+        <div class="shot crop"><img src="assets/silnas/default-1.webp" alt=""></div></div>
+    </section>
+
+    <section class="blk" id="final"><div class="n">07</div><h2>Final Design</h2>
+      <p>A selection of screens across registration, billing, sample processing, results and reporting.</p>
+      <div class="gallery" style="margin-top:28px">
+        <figure class="tall"><div class="shot"><img src="assets/silnas/permintaan-pemeriksaan-specimen-default.webp" alt=""></div><figcaption>Examination request: specimen &amp; test packages</figcaption></figure>
+        <figure class="tall"><div class="shot"><img src="assets/silnas/detail-pembayaran-belum-dibayar-filled.webp" alt=""></div><figcaption>Payment details &amp; billing summary</figcaption></figure>
+        <figure class="tall"><div class="shot"><img src="assets/silnas/proses-data-sudah-diambil-asal-sampel-external.webp" alt=""></div><figcaption>Sample processing: external sample, collected</figcaption></figure>
+        <figure class="tall"><div class="shot"><img src="assets/silnas/view-terima-terpisah.webp" alt=""></div><figcaption>Sample receipt: accepted separately with notes</figcaption></figure>
+        <figure class="tall"><div class="shot"><img src="assets/silnas/default.webp" alt=""></div><figcaption>Test result input per sample &amp; parameter</figcaption></figure>
+
+        <figure style="grid-column:span 2"><div class="shot"><img src="assets/silnas/default-error-nik.webp" alt=""></div><figcaption>Report (LH) pickup &amp; delivery, with inline validation</figcaption></figure>
+        <figure style="grid-column:span 2"><div class="shot"><img src="assets/silnas/riwayat-revisi.webp" alt=""></div><figcaption>Revision history modal</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="outcome"><div class="n">08</div><h2>Outcome &amp; Learnings</h2>
+      <p>The approved designs went to development, and the built system was tested against the requirements defined in the PRD.</p>
+      <div class="grid2" style="margin-top:24px">
+        <div class="card"><h4><span class="ix">1</span>Requirements first</h4><p>Writing the PRD myself meant every screen could be traced back to an agreed requirement, which made the move from PRD to UI much smoother.</p></div>
+        <div class="card"><h4><span class="ix">2</span>Small, approved steps</h4><p>Reviewing one flow at a time with the product owner caught misunderstandings early, before they grew across a large, interconnected system.</p></div>
+        <div class="card"><h4><span class="ix">3</span>Working with domain experts</h4><p>Lab workflows are specialized, so gathering requirements with health experts helped me design screens around how laboratory work is actually done.</p></div>
+        <div class="card"><h4><span class="ix">4</span>Validating the build</h4><p>Testing the built system against the requirements closed the loop between the design intent and what was built.</p></div>
+      </div>
+    </section>
+
+    <a href="foodflash.html" class="next theme-ff"><div><div class="kicker">Next project</div><h3>Foodflash</h3></div><span class="btn solid">View →</span></a>
+  </main>
+</div>
+<footer class="contact" id="contact"><div class="wrap">
+  <div class="kicker" style="color:#8b8b95">Contact</div>
+  <h2>Let's design something<br><i>clear &amp; useful.</i></h2>
+  <div class="links">
+    <a href="mailto:revifauziah12@gmail.com">revifauziah12@gmail.com</a>
+    <a href="https://www.linkedin.com/in/revifauziah" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://bit.ly/4fzjSr7" target="_blank" rel="noopener">Portfolio files (Drive) ↗</a>
+  </div>
+  <div class="foot"><span>© 2026 Revi Fauziah — UI/UX Designer</span><span>Designed in Figma · Built with HTML/CSS</span></div>
+</div></footer>
+
+</body></html>
